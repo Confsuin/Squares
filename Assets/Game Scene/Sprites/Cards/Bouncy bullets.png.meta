@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Bouncy bullets_0: -1413617390780662207
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
