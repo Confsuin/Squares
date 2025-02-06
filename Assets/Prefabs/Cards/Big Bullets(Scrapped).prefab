@@ -278,7 +278,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: '<color=green>+75%</color> Bullet Size
 
-    <color=green>+25%</color> Damage
+    <color=green>+25%</color> Dmg
 
     <color=red>+0.25s</color>
     Reload Speed'
@@ -552,10 +552,11 @@ MonoBehaviour:
   BulletSlow: 1
   AttackSpeed: 1
   Range: 1
+  TeleportDistance: 0
   BulletBounces: 0
   BulletCount: 0
   FireRadius: 0
-  ExplosiveRadius: 0
+  ExplosionRadius: 0
   ReloadSpeed: 0.25
   Ammo: 0
   BlockCoolDown: 0
