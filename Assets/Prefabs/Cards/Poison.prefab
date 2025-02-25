@@ -201,7 +201,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5754557413647809088, guid: 678690f015db1f94a83f48f6e7707e24, type: 3}
+  m_Sprite: {fileID: -4347532159779508366, guid: 59c277881b77c374ca47ce70274c2110, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -558,7 +558,7 @@ MonoBehaviour:
   ShotgunCount: 0
   FireRadius: 0
   ExplosionRadius: 0
-  GunInnaccuracy: 0
+  GunInaccuracy: 0
   ReloadSpeed: 0
   Ammo: -1
   BlockCoolDown: 0
