@@ -9,7 +9,7 @@ public class PlayerPoints1 : MonoBehaviour
     public PointCounter pointCounter;
     void Start()
     {
-        pointCounter = GameObject.FindGameObjectWithTag("Player1 Point").GetComponent<PointCounter>();
+        pointCounter = GetComponentInChildren<PointCounter>();
         Player1Point = GetComponent<Slider>();
         Player1Point.maxValue = pointCounter.MaxPoints;
         Player1Point.value = pointCounter.CurrentPoints;
