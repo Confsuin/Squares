@@ -7053,6 +7053,14 @@ PrefabInstance:
       propertyPath: BulletPoison
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 232454222952807659, guid: dd95aa9e395220546b92c815e7f436db, type: 3}
+      propertyPath: ExplosionDMG
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 232454222952807659, guid: dd95aa9e395220546b92c815e7f436db, type: 3}
+      propertyPath: ExplosionRadius
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 522230284982273392, guid: dd95aa9e395220546b92c815e7f436db, type: 3}
       propertyPath: m_Name
       value: Player1
